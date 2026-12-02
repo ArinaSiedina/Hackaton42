@@ -12,7 +12,30 @@ The demo uses fictional people, `example.com` email addresses, source documents,
 
 ## Run locally
 
-Use **Node.js 24** and npm. From this directory:
+Use **Node.js 24** and npm. **A GitHub commit does not update a Vite server already running on your computer.** To get the latest version in an existing Git clone, stop your dev server with `Ctrl+C`, run `git pull origin main` from the repository root, then restart Vite. If you previously unpacked a ZIP instead of cloning, clone this repository into a fresh folder (the ZIP has no Git history).
+
+Fresh checkout on Windows PowerShell:
+
+```powershell
+git clone https://github.com/ArinaSiedina/Hackaton42.git
+cd Hackaton42/frontend
+npm ci
+npm run dev
+```
+
+If you already cloned the repository:
+
+```powershell
+# Run from the repository root
+git pull origin main
+cd frontend
+npm ci
+npm run dev
+```
+
+The local address points to files on **your own machine**, not the latest GitHub commit.
+
+From this directory:
 
 ```bash
 cd frontend
@@ -28,7 +51,7 @@ The repository includes a build-and-deploy workflow for GitHub Pages. After the 
 
 **https://arinasiedina.github.io/Hackaton42/?employeeId=EMP-001**
 
-This is the configured destination, not confirmation of a successful deployment. The **Deploy First Shift to GitHub Pages** Actions run and the repository's Pages settings show deployment status.
+This is the configured destination, not confirmation of a successful deployment. **A 404 before initial deployment is expected when Pages has not been enabled.** Open [repository Settings → Pages](https://github.com/ArinaSiedina/Hackaton42/settings/pages), set **Build and deployment → Source = GitHub Actions**, and re-run the **Deploy First Shift to GitHub Pages** workflow under Actions. The site is live only after the deployment job succeeds. The **Deploy First Shift to GitHub Pages** Actions run and the repository's Pages settings show deployment status.
 
 See [deployment instructions](docs/DEPLOYMENT.md) for the one-time setup, local production check, and troubleshooting.
 
