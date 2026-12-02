@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "first-shift-demo-v1",
+  "is_demo": true,
+  "profile": {
+    "id": "demo-supervisor",
+    "display_name": "Alex Morgan",
+    "role": "New supervisor",
+    "team_id": "team-launch"
+  },
+  "teams": [
+    {
+      "id": "team-launch",
+      "name": "Launch Enablement",
+      "site": "Demo Campus",
+      "summary": "A fictional team helping new colleagues find the people, information and tools they need for their first week.",
+      "member_ids": ["marta-novak", "daniel-reed", "eva-kolar"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "marta-novak",
+      "name": "Marta Novak",
+      "role": "Onboarding coordinator",
+      "team": "Launch Enablement",
+      "email": "marta.novak@example.com",
+      "expertise": ["First-week plans", "Process ownership", "Finding the right contact"]
+    },
+    {
+      "id": "daniel-reed",
+      "name": "Daniel Reed",
+      "role": "Team buddy",
+      "team": "Launch Enablement",
+      "email": "daniel.reed@example.com",
+      "expertise": ["Team introductions", "Daily routines", "Workspace tour"]
+    },
+    {
+      "id": "eva-kolar",
+      "name": "Eva Kolar",
+      "role": "Learning partner",
+      "team": "Launch Enablement",
+      "email": "eva.kolar@example.com",
+      "expertise": ["Learning resources", "Training access", "Learning goals"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "week-one-guide",
+      "title": "First-week planning guide",
+      "version": "demo-1.0",
+      "status": "demo",
+      "content": "DEMO — fictional training material, not a Škoda Auto policy.\n\nBefore a new colleague starts, prepare a first-week plan covering team introductions, the workspace tour and access to learning resources. Review the draft with the onboarding coordinator.\n\nThe approval step is incomplete in this demo guide: the final approver is not specified. Do not assume that the coordinator is the approver. Ask the coordinator to identify the appropriate owner and the supporting source.",
+      "effective_from": "2026-12-01",
+      "owner_id": "marta-novak"
+    },
+    {
+      "id": "team-responsibilities",
+      "title": "Meet your onboarding contacts",
+      "version": "demo-1.0",
+      "status": "demo",
+      "content": "DEMO — fictional training material, not a Škoda Auto policy.\n\nMarta Novak coordinates first-week planning and helps locate process owners. Daniel Reed helps with introductions and the workspace tour. Eva Kolar helps with learning resources.\n\nThis contact guide describes support responsibilities. It does not assign approval authority for a first-week plan.",
+      "effective_from": "2026-12-01",
+      "owner_id": "marta-novak"
+    }
+  ],
+  "missions": [
+    {
+      "id": "find-missing-link",
+      "title": "Find the missing link",
+      "kind": "clarification",
+      "chapter": "01 / Your first shift",
+      "summary": "Your first-week plan is ready. One important responsibility is still missing.",
+      "briefing": "You are welcoming a new colleague to Launch Enablement. The available guide tells you how to prepare the first-week plan, but it does not identify the final approver. Review the two sources and the coordinator's contact card. The next step will let you ask in person, prepare an email or check for a newly published answer.",
+      "question": "Who gives final approval for a new colleague's first-week plan in Launch Enablement at Demo Campus?",
+      "estimated_minutes": 5,
+      "contact_id": "marta-novak",
+      "source_ids": ["week-one-guide", "team-responsibilities"],
+      "issue_key": "first-week-plan.final-approver",
+      "scope": {
+        "team_id": "team-launch",
+        "site": "Demo Campus"
+      }
+    }
+  ],
+  "progress": [
+    {
+      "mission_id": "find-missing-link",
+      "status": "available",
+      "contact_method": null,
+      "last_checked_at": null
+    }
+  ],
+  "notebook": []
+}
