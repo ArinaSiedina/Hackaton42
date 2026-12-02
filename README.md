@@ -2,6 +2,10 @@
 
 A mobile-first, mission-based onboarding demo for new supervisors, prepared for the **Škoda Auto × 42 Prague hackathon**. English interface, illustrated mission scenes, React frontend, and a separate Python API foundation.
 
+## Team development
+
+For team collaboration, start with [GitHub Issues](https://github.com/ArinaSiedina/Hackaton42/issues) and read [TEAM_WORKFLOW.md](docs/TEAM_WORKFLOW.md). Each feature uses a short-lived branch and a pull request; do not develop experimental features directly on the published `main` branch.
+
 ## The experience
 
 The mission map always offers a clear **Start mission** or **Continue** action. A focused mission screen shows one objective at a time; People, Knowledge, and Notebook remain available from the main navigation.
